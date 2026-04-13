@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project_OOP_Ogrenci_Yonetim_Sistemi", "Project_OOP_Ogrenci_Yonetim_Sistemi\Project_OOP_Ogrenci_Yonetim_Sistemi.csproj", "{F857A077-88CB-427C-8958-6C38FD786245}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F857A077-88CB-427C-8958-6C38FD786245}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F857A077-88CB-427C-8958-6C38FD786245}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F857A077-88CB-427C-8958-6C38FD786245}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F857A077-88CB-427C-8958-6C38FD786245}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BEEF8DA3-692F-441F-B800-625B366DC733}
+	EndGlobalSection
+EndGlobal
